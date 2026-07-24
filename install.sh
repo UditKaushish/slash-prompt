@@ -4,7 +4,7 @@
 # Safe to re-run: it just overwrites the two command files with the latest version.
 set -euo pipefail
 
-REPO_RAW="https://raw.githubusercontent.com/uditkaushish/slash-prompt/main"
+REPO_RAW="https://raw.githubusercontent.com/UditKaushish/slash-prompt/main"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" 2>/dev/null && pwd || echo "")"
 
 installed_any=false

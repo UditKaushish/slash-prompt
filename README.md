@@ -34,7 +34,7 @@ LLM coding agents are only as good as the prompt they get. Most of us type fast,
 One line (installs for whichever of Claude Code / Codex you have):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/uditkaushish/slash-prompt/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/UditKaushish/slash-prompt/main/install.sh | bash
 ```
 
 Or manually:
