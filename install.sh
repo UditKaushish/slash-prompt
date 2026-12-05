@@ -5,7 +5,13 @@
 set -euo pipefail
 
 REPO_RAW="https://raw.githubusercontent.com/UditKaushish/slash-prompt/main"
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" 2>/dev/null && pwd || echo "")"
+# Directory of this script when it is run from a file (a clone of the repo).
+# Left empty when the script is piped into bash (curl | bash): there is no
+# script file then, and the current directory must not be mistaken for a clone.
+SCRIPT_DIR=""
+if [ -n "${BASH_SOURCE[0]:-}" ] && [ -f "${BASH_SOURCE[0]}" ]; then
+  SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" 2>/dev/null && pwd || echo "")"
+fi
 
 installed_any=false
 
